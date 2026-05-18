@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Trip Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video id="bg-video" controls>
+    <source src="Ancient Egypt 101  National Geographic.mp4" type="video/mp4">
+</video>
+
+<br>
+
+<audio controls>
+    <source src="Ancient Egypt 101  National Geographic.mp3" type="audio/mpeg">
+</audio>
+
+<form>
+
+    <h1>Prepare your next trip with me</h1>
+    <p>Please take a moment to get in touch..</p>
+
+    <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+    </div>
+
+    <div>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your Email Address" required>
+    </div>
+
+    <div>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your Phone Number">
+    </div>
+
+    <div>
+        <label>Gender</label>
+        <input type="radio" name="gender" id="male">
+        <label class="inline-label" for="male">Male</label>
+        <input type="radio" name="gender" id="female">
+        <label class="inline-label" for="female">Female</label>
+    </div>
+
+    <div>
+        <label for="arrival">Arriving Date</label>
+        <input type="date" id="arrival">
+    </div>
+
+    <div>
+        <label for="departure">Departure Date</label>
+        <input type="date" id="departure">
+    </div>
+
+    <div>
+        <label for="passport">Passport</label>
+        <input type="file" id="passport">
+    </div>
+    
+    <div>
+        <label for="visa">Visa</label>
+        <input type="file" id="visa">
+    </div>
+
+    <div>
+        <label for="country">Where would you like to travel?</label>
+        <select id="country">
+            <option>Choose one</option>
+            <option>Egypt</option>
+            <option>France</option>
+            <option>Italy</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Please check on the services that you need</label>
+        <input type="checkbox" id="airline">
+        <label class="inline-label" for="airline">Airline Tickets</label>
+        <input type="checkbox" id="car">
+        <label class="inline-label" for="car">Rental Car</label>
+        <input type="checkbox" id="hotel">
+        <label class="inline-label" for="hotel">Hotel Accommodations</label>
+    </div>
+
+    <div>
+        <label>How would you like to travel?</label>
+        <input type="radio" name="travel" id="plane">
+        <label class="inline-label" for="plane">Plane</label>
+        <input type="radio" name="travel" id="train">
+        <label class="inline-label" for="train">Train</label>
+        <input type="radio" name="travel" id="bus">
+        <label class="inline-label" for="bus">Bus</label>
+        <input type="radio" name="travel" id="car2">
+        <label class="inline-label" for="car2">Car</label>
+    </div>
+
+    <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </div>
+
+</form>
+
+</body>
+</html>
